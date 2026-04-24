@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuario - Taller 2</title>
+</head>
+<body>
+
+    <h2>Formulario de Inscripción Académica</h2>
+    
+    <form action="#">
+        
+        <fieldset>
+            <legend>Información Personal</legend>
+
+            <p>
+                <label for="user_full_name">Nombres y Apellidos:</label><br>
+                <input type="text" id="user_full_name" name="user_full_name" required>
+            </p>
+
+            <p>
+                <label for="user_email">Dirección de correo:</label><br>
+                <input type="email" id="user_email" name="user_email" required>
+            </p>
+
+            <p>
+                <label for="user_age">Edad actual:</label><br>
+                <input type="number" id="user_age" name="user_age" min="1" max="100" required>
+            </p>
+
+            <p>
+                <label for="birth_date">Fecha de nacimiento:</label><br>
+                <input type="date" id="birth_date" name="birth_date" required>
+            </p>
+
+            <p>
+                <label for="user_pass">Clave de acceso:</label><br>
+                <input type="password" id="user_pass" name="user_pass" required>
+            </p>
+
+            <div>
+                <button type="submit">Registrar información</button>
+            </div>
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
